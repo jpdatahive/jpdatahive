@@ -6,16 +6,13 @@
 
 ### What I'm up to
 
-| **[Terminal Dogma](https://github.com/jpdatahive/terminal-dogma)** | **[Mnemosyne](https://github.com/jpdatahive/mnemosyne)** |
-| :--- | :--- |
-| A project exploring AI and some Human Nature concepts (with a little bit of 新世紀エヴァンゲリオン in it). | _I guess we can't really achieve pneuma if we don't attach ourselves to something._ |
-
+_🚧 Work in progress — new projects coming soon._
 
 ### Some more
 
 * 🌱 **Studying:** GenAI • AI Ethics • Golang • Python
 * 📖 **Reading:** The woman in the dunes - Kobo Abe
-* 💬 **Let's talk about:** animanga • politics • technology • sports
+* 💼 **Let's talk about:** animanga • politics • technology • sports
 * 🐈‍⬛ **Raising:** Oreo & Freya
 
 ### Stack
