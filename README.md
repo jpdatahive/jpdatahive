@@ -1,33 +1,37 @@
-<h1 align="center">Hi 👋, I'm JP</h1>
-<p align="center"><i>Brazilian renaissance-esque tinkerer with a passion for tech & human nature</i></p>
-<p align="center">
-  Software Engineering student using tech to better navigate life, explore human nature, and build thoughtful, creative things.
-</p>
+# João Pedro Bonfim
 
-### What I'm up to
+Software Engineer at **NTT DATA**, working remotely from Caculé, Bahia (Brazil). I build internal tools, automations, data apps and applied AI workflows for operations teams.
 
-_🚧 Work in progress — new projects coming soon._
+Portfolio (**EN** / **PT-BR**): **[jpdatahive.github.io](https://jpdatahive.github.io)** ([PT-BR](https://jpdatahive.github.io/?lang=pt))
+
+- [Thesis](https://jpdatahive.github.io/tese): when to use deterministic rules and when to use AI
+- [Projects](https://jpdatahive.github.io/fieldwork): production work and open source
+- [About](https://jpdatahive.github.io/sobre): career, stack and education
+- [Mosaic](https://jpdatahive.github.io/mosaico): experiments and off-screen snapshots
 
 ### Some more
 
-* 🌱 **Studying:** GenAI • AI Ethics • Golang • Python
-* 📖 **Reading:** The woman in the dunes - Kobo Abe
-* 💼 **Let's talk about:** animanga • politics • technology • sports
-* 🐈‍⬛ **Raising:** Oreo & Freya
+- 🌱 **Studying:** GenAI, AI Ethics, Go, Python
+- 📖 **Reading:** *Vidas Secas*, Graciliano Ramos · *Hands-On Machine Learning*, Aurélien Géron
+- 💬 **Let's talk about:** animanga, politics, technology, sports
+- 🐈‍⬛ **Raising:** Oreo & Freya
+- 🐧 **Running:** CachyOS + Hyprland & Noctalia
 
 ### Stack
 
-<p align="center">
-  <img src="https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54" alt="Python"/>
-  <img src="https://img.shields.io/badge/go-%2300ADD8.svg?style=flat&logo=go&logoColor=white" alt="Go"/>
-  <img src="https://img.shields.io/badge/django-%23092E20.svg?style=flat&logo=django&logoColor=white" alt="Django"/>
-  <img src="https://img.shields.io/badge/lua-%232C2D72.svg?style=flat&logo=lua&logoColor=white" alt="Lua"/>
-  <img src="https://img.shields.io/badge/bash_script-%23121011.svg?style=flat&logo=gnu-bash&logoColor=white" alt="Bash"/>
-  <img src="https://img.shields.io/badge/markdown-%23000000.svg?style=flat&logo=markdown&logoColor=white" alt="Markdown"/>
-  <br/>
-  <img src="https://img.shields.io/badge/docker-%230db7ed.svg?style=flat&logo=docker&logoColor=white" alt="Docker"/>
-  <img src="https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat&logo=amazon-aws&logoColor=white" alt="AWS"/>
-  <img src="https://img.shields.io/badge/azure-%230072C6.svg?style=flat&logo=microsoftazure&logoColor=white" alt="Azure"/>
-  <img src="https://img.shields.io/badge/Databricks-FF3621?style=flat&logo=databricks&logoColor=white" alt="Databricks"/>
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat&logoColor=black" alt="Hugging Face"/>
-</p>
+![Python](https://img.shields.io/badge/Python-3670A0?style=flat&logo=python&logoColor=ffdd54)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat&logo=databricks&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat&logo=pydantic&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat&logo=playwright&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-0db7ed?style=flat&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-121011?style=flat&logo=linux&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnu-bash&logoColor=white)
+
+---
+
+[LinkedIn](https://www.linkedin.com/in/jp-araujo-bonfim/) · [Email](mailto:jparaujocle@gmail.com) · [CV (EN)](https://jpdatahive.github.io/cv/Joao_Pedro_Bonfim_CV_EN.pdf) · [CV (PT-BR)](https://jpdatahive.github.io/cv/Joao_Pedro_Bonfim_CV_PT.pdf)
